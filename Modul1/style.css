@@ -1,0 +1,259 @@
+p {
+color: rgb(50, 15, 88);
+}
+h1 {
+color: rgb(98, 53, 119);
+}
+body {
+Background-color : rgb(230, 198, 238);
+}
+body {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  Background-color : rgb(230, 198, 238);
+  color: #222222;
+  margin: 20px;
+}
+
+.top-decor {
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #2c3e35;
+  margin-bottom: 6px;
+}
+
+.header-pill {
+  width: 65%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 22px;
+  background-color: #f4f8f6;
+  border: 2px solid #222222;
+  border-radius: 25px;
+  padding: 8px 18px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 15px;
+  font-weight: bold;
+  margin: 0;
+}
+
+table.kartu-utama {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table.kartu-utama > tbody > tr > td {
+  width: 50%;
+  padding: 10px;
+  vertical-align: top;
+}
+
+div.kartu-box {
+  background-color: #f7faf9;
+  border: 2px solid #222222;
+  border-radius: 22px;
+  padding: 18px;
+  box-shadow: 0 4px 0 0 #222222;
+  transition: transform 0.4s;
+}
+
+div.kartu-box:hover {
+  transform: translate(0, -5px);
+}
+
+.badge {
+  display: inline-block;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 4px 12px;
+  border: 1.5px solid #222222;
+  border-radius: 15px;
+  margin-bottom: 12px;
+}
+
+.badge-1 {
+  background-color: #2998e8;
+}
+
+.badge-2 {
+  background-color: #930eec;
+}
+
+img.avatar-bulat {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  transition: transform 0.4s;
+}
+
+img.avatar-bulat:hover {
+  transform: rotate(8deg);
+}
+
+.ring-1 {
+  border: 5px solid #1e88e5;
+}
+
+.ring-2 {
+  border: 5px solid #930eec;
+}
+
+.nama {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 12px;
+  margin-bottom: 6px;
+}
+
+.peran-pill {
+  width: 65%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 14px;
+  text-align: center;
+  font-size: 11.5px;
+  font-weight: bold;
+  border: 1.5px solid #222222;
+  border-radius: 15px;
+  padding: 3px 10px;
+}
+
+.pill-1 {
+  background-color: #dff1fd;
+  color: #1565c0;
+}
+
+.pill-2 {
+  background-color: #f7d3fa;
+  color: #4d2855;
+}
+
+.bio {
+  background-color: #ffffff;
+  border: 1.5px solid #222222;
+  border-radius: 14px;
+  padding: 12px;
+  text-align: left;
+  line-height: 1.45;
+  font-size: 12.5px;
+  margin-bottom: 14px;
+}
+
+.label-kuning {
+  display: inline-block;
+  background-color: #bfaddb;
+  color: #222222;
+  border: 1.5px solid #222222;
+  border-radius: 10px;
+  padding: 3px 10px;
+  font-size: 10.5px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+table.song-tabel {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1.5px solid #222222;
+  color: #ffffff;
+  margin-bottom: 14px;
+}
+
+.song-1 {
+  background-color: #26292e;
+}
+
+.song-2 {
+  background-color: #4a3525;
+}
+
+table.song-tabel td {
+  padding: 8px;
+  vertical-align: middle;
+}
+
+.media-thumb {
+  width: 48px;
+  height: 48px;
+  border-radius: 6px;
+  display: block;
+}
+
+.media-judul {
+  font-size: 13.5px;
+  font-weight: bold;
+}
+
+.media-sub {
+  font-size: 11.5px;
+  color: #d5d8dc;
+  margin-bottom: 4px;
+}
+
+.preview-tag {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  font-size: 10px;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.song-kontrol {
+  text-align: right;
+  font-size: 13px;
+  color: #e5e7e9;
+}
+
+.play-btn {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #222222;
+  width: 22px;
+  height: 22px;
+  line-height: 22px;
+  text-align: center;
+  border-radius: 50%;
+  font-size: 10px;
+}
+
+table.movie-tabel {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border: 1.5px solid #222222;
+}
+
+table.movie-tabel td {
+  padding: 8px;
+  vertical-align: middle;
+}
+
+.poster-thumb {
+  width: 44px;
+  height: 58px;
+  border-radius: 6px;
+  border: 1px solid #cccccc;
+  display: block;
+}
+
+.movie-judul {
+  font-size: 13.5px;
+  font-weight: bold;
+  color: #222222;
+}
+
+.movie-sub {
+  font-size: 11.5px;
+  color: #666666;
+  margin-top: 2px;
+}
